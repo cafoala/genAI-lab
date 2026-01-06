@@ -1,0 +1,2 @@
+# genAI-lab
+Learning genAI
